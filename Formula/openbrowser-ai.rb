@@ -1,8 +1,8 @@
 class OpenbrowserAi < Formula
   desc "AI-powered browser automation using CodeAgent and CDP"
   homepage "https://docs.openbrowser.me"
-  url "https://files.pythonhosted.org/packages/92/c5/c3bdbd20136c3702f42c2977eb8f29c6ddfad39ba1e1418245f81efcacfc/openbrowser_ai-0.1.121.tar.gz"
-  sha256 "cbbd7eb025eb508cb831a2f5e0749934558d9be66d4e78d4d4d2fe473dd11fd8"
+  url "https://files.pythonhosted.org/packages/1c/49/fe1ce27d1b4ffacf22c559eca9662c22b1c869cdddf27a5a506b97425339/openbrowser_ai-0.1.122.tar.gz"
+  sha256 "6215268ab941cabf7f0c5fec657e4b7b434687822c9a816429a604c9b9d1dcc3"
   license "MIT"
 
   depends_on "python@3.12"
@@ -14,16 +14,12 @@ class OpenbrowserAi < Formula
       odie "Python venv module not available"
     end
 
-    # Create virtualenv
     system python3, "-m", "venv", libexec
-    # Install from PyPI (includes all dependencies)
     system libexec/"bin/pip", "install", "--no-cache-dir", "openbrowser-ai==#{version}"
-    # Symlink the CLI entry point
     bin.install_symlink Dir[libexec/"bin/openbrowser*"]
   end
 
   def post_install
-    # Install Chromium for browser automation
     system bin/"openbrowser-ai", "install"
   rescue StandardError
     opoo "Chromium install skipped. Run 'openbrowser-ai install' manually."
