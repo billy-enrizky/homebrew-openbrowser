@@ -1,8 +1,8 @@
 class OpenbrowserAi < Formula
   desc "AI-powered browser automation using CodeAgent and CDP"
   homepage "https://docs.openbrowser.me"
-  url "https://files.pythonhosted.org/packages/d3/45/9fd63c3382957facad565756fda7ccb1e99f343f82cec2e016e7e40b8e60/openbrowser_ai-0.1.223.tar.gz"
-  sha256 "deccf9714ab7f486e129e81d73c4fc4999f8dc07831e954d8ea46e39e8a9c5b2"
+  url "https://files.pythonhosted.org/packages/6c/2f/9c9ee3fc6668dfdb303fcafa138e36b85cd34c346ca74bb95bfcb80e3b78/openbrowser_ai-0.1.224.tar.gz"
+  sha256 "ceff1c19f68599e263aefd0c99f0ed0a0e11ceaacf33f21b37e644f227883a02"
   license "MIT"
 
   depends_on "python@3.12"
